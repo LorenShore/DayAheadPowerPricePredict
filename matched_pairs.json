@@ -1,0 +1,639 @@
+[
+  {
+    "date": "2026-01-05",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0105.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0105.xlsx"
+    ]
+  },
+  {
+    "date": "2026-01-06",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0106.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0106.xlsx"
+    ]
+  },
+  {
+    "date": "2026-01-10",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0110.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0110.xlsx"
+    ]
+  },
+  {
+    "date": "2026-01-11",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0111.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0111.xlsx"
+    ]
+  },
+  {
+    "date": "2026-01-12",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0112.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0112.xlsx"
+    ]
+  },
+  {
+    "date": "2026-01-13",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0113.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0113.xlsx"
+    ]
+  },
+  {
+    "date": "2026-01-14",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0114.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0114.xlsx"
+    ]
+  },
+  {
+    "date": "2026-01-16",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0116.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0116.xlsx"
+    ]
+  },
+  {
+    "date": "2026-01-22",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0122.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0122.xlsx"
+    ]
+  },
+  {
+    "date": "2026-01-23",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0123.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0123.xlsx"
+    ]
+  },
+  {
+    "date": "2026-01-27",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0127.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0127.xlsx"
+    ]
+  },
+  {
+    "date": "2026-01-28",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0128.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0128.xlsx"
+    ]
+  },
+  {
+    "date": "2026-01-29",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0129.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0129.xlsx"
+    ]
+  },
+  {
+    "date": "2026-01-30",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0130.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0130.xlsx"
+    ]
+  },
+  {
+    "date": "2026-02-25",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0225.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0225.xlsx"
+    ]
+  },
+  {
+    "date": "2026-02-26",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0226.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0226.xlsx"
+    ]
+  },
+  {
+    "date": "2026-02-27",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0227.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0227.xlsx"
+    ]
+  },
+  {
+    "date": "2026-02-28",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0228.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0228.xlsx"
+    ]
+  },
+  {
+    "date": "2026-09-19",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0919.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0919.xlsx"
+    ]
+  },
+  {
+    "date": "2026-09-20",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0920.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0920.xlsx"
+    ]
+  },
+  {
+    "date": "2026-09-21",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0921.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0921.xlsx"
+    ]
+  },
+  {
+    "date": "2026-09-22",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0922.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0922.xlsx"
+    ]
+  },
+  {
+    "date": "2026-09-23",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0923.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0923.xlsx"
+    ]
+  },
+  {
+    "date": "2026-09-24",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0924.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0924.xlsx"
+    ]
+  },
+  {
+    "date": "2026-09-25",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0925.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0925.xlsx"
+    ]
+  },
+  {
+    "date": "2026-09-27",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0927.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0927.xlsx"
+    ]
+  },
+  {
+    "date": "2026-09-28",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0928.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0928.xlsx"
+    ]
+  },
+  {
+    "date": "2026-09-29",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0929.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0929.xlsx"
+    ]
+  },
+  {
+    "date": "2026-09-30",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格0930.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计0930.xlsx"
+    ]
+  },
+  {
+    "date": "2026-10-07",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1007.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1007.xlsx"
+    ]
+  },
+  {
+    "date": "2026-10-08",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1008.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1008.xlsx"
+    ]
+  },
+  {
+    "date": "2026-10-09",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1009.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1009.xlsx"
+    ]
+  },
+  {
+    "date": "2026-10-10",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1010.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1010.xlsx"
+    ]
+  },
+  {
+    "date": "2026-10-11",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1011.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1011.xlsx"
+    ]
+  },
+  {
+    "date": "2026-10-14",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1014.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1014.xlsx"
+    ]
+  },
+  {
+    "date": "2026-10-15",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1015.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1015.xlsx"
+    ]
+  },
+  {
+    "date": "2026-10-16",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1016.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1016.xlsx"
+    ]
+  },
+  {
+    "date": "2026-10-17",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1017.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1017.xlsx"
+    ]
+  },
+  {
+    "date": "2026-10-21",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1021.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1021.xlsx"
+    ]
+  },
+  {
+    "date": "2026-10-22",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1022.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1022.xlsx"
+    ]
+  },
+  {
+    "date": "2026-10-23",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1023.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1023.xlsx"
+    ]
+  },
+  {
+    "date": "2026-10-28",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1028.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1028.xlsx"
+    ]
+  },
+  {
+    "date": "2026-10-30",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1030.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1030.xlsx"
+    ]
+  },
+  {
+    "date": "2026-11-01",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1101.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1101.xlsx"
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1102.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1102.xlsx"
+    ]
+  },
+  {
+    "date": "2026-11-03",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1103.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1103.xlsx"
+    ]
+  },
+  {
+    "date": "2026-11-04",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1104.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1104.xlsx"
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1105.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1105.xlsx"
+    ]
+  },
+  {
+    "date": "2026-11-06",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1106.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1106.xlsx"
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1107.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1107.xlsx"
+    ]
+  },
+  {
+    "date": "2026-11-11",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1111.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1111.xlsx"
+    ]
+  },
+  {
+    "date": "2026-11-12",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1112.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1112.xlsx"
+    ]
+  },
+  {
+    "date": "2026-11-13",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1113.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1113.xlsx"
+    ]
+  },
+  {
+    "date": "2026-11-14",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1114.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1114.xlsx"
+    ]
+  },
+  {
+    "date": "2026-11-18",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1118.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1118.xlsx"
+    ]
+  },
+  {
+    "date": "2026-11-19",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1119.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1119.xlsx"
+    ]
+  },
+  {
+    "date": "2026-11-20",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1120.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1120.xlsx"
+    ]
+  },
+  {
+    "date": "2026-11-21",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1121.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1121.xlsx"
+    ]
+  },
+  {
+    "date": "2026-11-23",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1123.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1123.xlsx"
+    ]
+  },
+  {
+    "date": "2026-11-24",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1124.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1124.xlsx"
+    ]
+  },
+  {
+    "date": "2026-11-25",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1125.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1125.xlsx"
+    ]
+  },
+  {
+    "date": "2026-11-26",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1126.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1126.xlsx"
+    ]
+  },
+  {
+    "date": "2026-11-27",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1127.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1127.xlsx"
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1128.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1128.xlsx"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1129.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1129.xlsx"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1130.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1130.xlsx"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1201.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1201.xlsx"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1202.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1202.xlsx"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1203.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1203.xlsx"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1204.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1204.xlsx"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1205.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1205.xlsx"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1209.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1209.xlsx"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1210.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1210.xlsx"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1211.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1211.xlsx"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1213.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1213.xlsx"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1214.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1214.xlsx"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1215.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1215.xlsx"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1216.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1216.xlsx"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1217.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1217.xlsx"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1218.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1218.xlsx"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1219.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1219.xlsx"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1220.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1220.xlsx"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1221.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1221.xlsx"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1222.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1222.xlsx"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1225.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1225.xlsx"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1226.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1226.xlsx"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1227.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1227.xlsx"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1228.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1228.xlsx"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1229.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1229.xlsx"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1230.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1230.xlsx"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "target_file": "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前系统能量价格及机组节点价格1231.xlsx",
+    "feature_files": [
+      "F:\\MyProjects\\日前市场电价预测模型\\historyData\\日前市场各类数据统计1231.xlsx"
+    ]
+  }
+]
